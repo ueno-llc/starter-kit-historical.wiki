@@ -34,7 +34,7 @@ webpack(client)
     } else {
       server.plugins.push(new webpack.DefinePlugin({
         'process.env.CLIENT_HASH': JSON.stringify(stats.hash),
-      });
+      }));
     }
 
     webpack(server)
